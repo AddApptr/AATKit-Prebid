@@ -20,8 +20,8 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
-        .package(url: "https://github.com/AddApptr/AATKit-GoogleMobileAds.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
+        .package(url: "https://github.com/AddApptr/AATKit-GoogleMobileAds.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -41,18 +41,18 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATDFPPrebidAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATDFPPrebidAdapter.zip",
-            checksum: "e2bd11856f1a3b66d744f3f2b692378bd0f9acaf5b48830c83782d564b729dc6"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATDFPPrebidAdapter.zip",
+            checksum: "0273e83a36d15c0fd06fc9fb7e9a2e256765c8780d8bfbdebfb552163e52f14a"
         ),
         .binaryTarget(
             name: "AATOMSDK_Prebidorg",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/OMSDK_Prebidorg.zip",
-            checksum: "177ae6784188eb5b952fab19b246b1a22293180075040b27ed059c1eb420eb39"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/OMSDK_Prebidorg.zip",
+            checksum: "982adc965319b2a6a78f0d55743810bd8d208cca30e11153177e21cb7468cce7"
         ),
         .binaryTarget(
             name: "AATPrebidMobile",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/PrebidMobile.zip",
-            checksum: "4d187a9505908ba7c502953b56237e0b171ab9249f08ebee5278363ecf5e67c0"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/PrebidMobile.zip",
+            checksum: "b9b53667cc4855c59901c3fae14d0fb724b37c541c179bcbb6ce8145fd089a27"
         ),
     ]
 )
